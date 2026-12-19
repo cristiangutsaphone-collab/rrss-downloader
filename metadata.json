@@ -1,0 +1,8 @@
+{
+  "name": "DM Studio RRSS Downloader",
+  "description": "Descargador personal rápido y sin anuncios para videos de TikTok, Instagram y Facebook con historial local de descargas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
