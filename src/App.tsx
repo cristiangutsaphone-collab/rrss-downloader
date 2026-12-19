@@ -495,7 +495,7 @@ export default function App() {
 
       <footer className="border-t border-slate-200 dark:border-slate-800/90 py-6">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
-          <span>DM Studio RRSS Downloader · Uso personal · Historial guardado localmente en tu navegador</span>
+          <span>DM Studio RRSS Downloader</span>
           <span>Sin rastreadores ni publicidad</span>
         </div>
       </footer>
